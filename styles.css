@@ -1,0 +1,9 @@
+
+.navImg img {
+    width: auto;
+    height: 65px;
+}
+
+.hidden a {
+    top: -100px;
+}
